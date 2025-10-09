@@ -1,13 +1,22 @@
 public class Level {
     /** Returns true if the player reached the goal on this level and returns false otherwise */
+    private boolean goalReached;
+    private int points;
     public boolean goalReached()
     {
-
+        return goalReached;
     }
-
-    /** Returns then number of points (a positive integer) recorded for this level */
+    public void reachGoal()
+    {
+        goalReached = true;
+    }
+    /** Returns the number of points (a positive integer) recorded for this level */
     public int getPoints()
     {
-
+        return points;
+    }
+    public void setPoints(int p)
+    {
+        points = p;
     }
 }
